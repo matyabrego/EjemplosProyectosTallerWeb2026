@@ -88,7 +88,8 @@ public class RepositorioSucursalImplTest {
 
         Sucursal sucursal_mdq = new Sucursal();
         sucursal_mdq.setNombre("Mostaza");
-        this.repositorioSucursalImpl.guardar(sucursal_mdq);
+        //this.repositorioSucursalImpl.guardar(sucursal_mdq);
+        this.sessionFactory.getCurrentSession().save(sucursal_mdq); //OTRA FORMA DISTINTA DE GUARDAR
 
         Sucursal sucursal_mdz = new Sucursal();
         sucursal_mdz.setNombre("Mostaza_MDZ");
